@@ -21,4 +21,6 @@ It shares a hub entry with the first version; both are preserved here separately
 **Browse it with sprite previews and in-page file viewing:**
 https://archive.atomixentertainment.org/hurricane-2-0
 
+Part of a [93-project archive of publicly released BYOND / Dream Maker game source](https://github.com/dreamhub-archive), preserved so it stays available.
+
 If a game is yours and you want credit added, reach out through the site above.
